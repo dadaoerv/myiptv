@@ -16,7 +16,7 @@ jobs:
 
       - name: download & replace
         run: |
-          SRC_URL="https://raw.githubusercontent.com/qwerttvv/Beijing-IPTV/master/IPTV-Mobile.m3u"
+          SRC_URL="https://raw.githubusercontent.com/qwerttvv/Beijing-IPTV/refs/heads/master/IPTV-Unicom.m3u"
           wget -O IPTV-Mobile.m3u "$SRC_URL"
           sed -i 's/192.168.123.1/192.168.31.151/g' IPTV-Mobile.m3u
 
